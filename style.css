@@ -1,0 +1,51 @@
+body {
+    font-family: Ariel, sans-serif;
+    background: linear-gradient(135deg, rgba(235, 5, 5, 0.788), #0b58dc);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+input[type="number"],
+input[type=text] {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 20px;
+}
+
+button {
+    width: 95%;
+    padding: 12px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1a5aed;
+}
+
+button.copiar {
+    background: #6a11cb;
+}
+
+button.copiar:hover {
+    background: #530fa3;
+}
